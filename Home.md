@@ -23,4 +23,3 @@ ALTRE ANNOTAZIONI:
 - Useremo la classe WebClient (incapsula FTP)
 - Per salvare la configurazione dell'utente su disco usiamo System.IO.StreamWrite.
 - Tramite UDP si mandano file JSON con la configurazione dell'utente
-- Useremo SQL Server Express
