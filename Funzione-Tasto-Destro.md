@@ -1,15 +1,4 @@
-
-
-
-
-
-
-
-
-
-
-
-
+//
 public static void Register(string fileType, string shellKeyName, string menuText, string menuCommand)
 {
       try
